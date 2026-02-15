@@ -1,0 +1,395 @@
+2026-02-15T10:57:36  INFO     ─── scratch-backup session started ───
+2026-02-15T10:57:36  INFO     Workspace: /home/mc20000/sb3bck/1/scratch_backup_workspace
+2026-02-15T10:57:36  INFO     HEADER: ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2026-02-15T10:57:36  INFO     HEADER:     scratch-backup  —  setup                  
+2026-02-15T10:57:36  INFO     HEADER: ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2026-02-15T11:00:58  INFO     Scratch user: mc20000
+2026-02-15T11:00:58  INFO     GitHub repo : sb3-backups
+2026-02-15T11:00:58  INFO     Do unshare  : True
+2026-02-15T11:00:58  INFO     HEADER: Step 1 / 4 — Logging in
+2026-02-15T11:00:58  INFO     INFO: Scratch …
+2026-02-15T11:00:58  DEBUG    Starting new HTTPS connection (1): scratch.mit.edu:443
+2026-02-15T11:00:58  DEBUG    https://scratch.mit.edu:443 "POST /login/ HTTP/1.1" 200 171
+2026-02-15T11:00:58  DEBUG    Starting new HTTPS connection (1): scratch.mit.edu:443
+2026-02-15T11:00:58  DEBUG    https://scratch.mit.edu:443 "POST /session HTTP/1.1" 301 0
+2026-02-15T11:00:58  DEBUG    https://scratch.mit.edu:443 "GET /session/ HTTP/1.1" 200 658
+2026-02-15T11:00:58  INFO     OK: Logged in to Scratch as  mc20000
+2026-02-15T11:00:58  INFO     INFO: GitHub …
+2026-02-15T11:00:58  DEBUG    Starting new HTTPS connection (1): api.github.com:443
+2026-02-15T11:00:59  DEBUG    https://api.github.com:443 "GET /user HTTP/1.1" 401 None
+2026-02-15T11:00:59  ERROR    ERR: GitHub login failed: 401 {"message": "Bad credentials", "documentation_url": "https://docs.github.com/rest", "status": "401"}
+2026-02-15T11:00:59  ERROR    GitHub login failed: 401 {"message": "Bad credentials", "documentation_url": "https://docs.github.com/rest", "status": "401"}
+2026-02-15T11:01:04  INFO     ─── scratch-backup session started ───
+2026-02-15T11:01:04  INFO     Workspace: /home/mc20000/sb3bck/1/scratch_backup_workspace
+2026-02-15T11:01:04  INFO     HEADER: ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2026-02-15T11:01:04  INFO     HEADER:     scratch-backup  —  setup                  
+2026-02-15T11:01:04  INFO     HEADER: ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+2026-02-15T11:15:28  INFO     ─── session start ───
+2026-02-15T11:16:27  DEBUG    Starting new HTTPS connection (1): scratch.mit.edu:443
+2026-02-15T11:16:27  DEBUG    https://scratch.mit.edu:443 "POST /login/ HTTP/1.1" 200 171
+2026-02-15T11:16:27  DEBUG    Starting new HTTPS connection (1): scratch.mit.edu:443
+2026-02-15T11:16:27  DEBUG    https://scratch.mit.edu:443 "POST /session HTTP/1.1" 301 0
+2026-02-15T11:16:28  DEBUG    https://scratch.mit.edu:443 "GET /session/ HTTP/1.1" 200 658
+2026-02-15T11:16:28  DEBUG    Starting new HTTPS connection (1): api.github.com:443
+2026-02-15T11:16:28  DEBUG    https://api.github.com:443 "GET /user HTTP/1.1" 200 None
+2026-02-15T11:16:30  INFO     Step 1 / 4 — Logging in
+2026-02-15T11:16:30  INFO     Scratch …
+2026-02-15T11:16:30  DEBUG    Starting new HTTPS connection (1): scratch.mit.edu:443
+2026-02-15T11:16:30  DEBUG    https://scratch.mit.edu:443 "POST /login/ HTTP/1.1" 200 171
+2026-02-15T11:16:30  DEBUG    Starting new HTTPS connection (1): scratch.mit.edu:443
+2026-02-15T11:16:31  DEBUG    https://scratch.mit.edu:443 "POST /session HTTP/1.1" 301 0
+2026-02-15T11:16:31  DEBUG    https://scratch.mit.edu:443 "GET /session/ HTTP/1.1" 200 658
+2026-02-15T11:16:31  INFO     Logged in to Scratch as  mc20000
+2026-02-15T11:16:31  INFO     GitHub …
+2026-02-15T11:16:31  DEBUG    Starting new HTTPS connection (1): api.github.com:443
+2026-02-15T11:16:31  DEBUG    https://api.github.com:443 "GET /user HTTP/1.1" 200 None
+2026-02-15T11:16:31  INFO     Logged in to GitHub as   mc20000-01
+2026-02-15T11:16:31  INFO     Step 2 / 4 — Setting up GitHub repo
+2026-02-15T11:16:31  DEBUG    https://api.github.com:443 "GET /user HTTP/1.1" 200 None
+2026-02-15T11:16:32  DEBUG    https://api.github.com:443 "GET /repos/mc20000-01/backup-sb3-from-scratch HTTP/1.1" 404 None
+2026-02-15T11:16:32  INFO     Creating private repo 'backup-sb3-from-scratch' …
+2026-02-15T11:16:32  DEBUG    https://api.github.com:443 "POST /user/repos HTTP/1.1" 404 None
+2026-02-15T11:16:32  INFO     Repo setup failed: 404 {"message": "Not Found", "documentation_url": "https://docs.github.com/rest/repos/repos#create-a-repository-for-the-authenticated-user", "status": "404"}
+2026-02-15T11:17:32  INFO     Step 1 / 4 — Logging in
+2026-02-15T11:17:32  INFO     Scratch …
+2026-02-15T11:17:32  DEBUG    Starting new HTTPS connection (1): scratch.mit.edu:443
+2026-02-15T11:17:33  DEBUG    https://scratch.mit.edu:443 "POST /login/ HTTP/1.1" 200 171
+2026-02-15T11:17:33  DEBUG    Starting new HTTPS connection (1): scratch.mit.edu:443
+2026-02-15T11:17:33  DEBUG    https://scratch.mit.edu:443 "POST /session HTTP/1.1" 301 0
+2026-02-15T11:17:33  DEBUG    https://scratch.mit.edu:443 "GET /session/ HTTP/1.1" 200 658
+2026-02-15T11:17:33  INFO     Logged in to Scratch as  mc20000
+2026-02-15T11:17:33  INFO     GitHub …
+2026-02-15T11:17:33  DEBUG    Starting new HTTPS connection (1): api.github.com:443
+2026-02-15T11:17:33  DEBUG    https://api.github.com:443 "GET /user HTTP/1.1" 200 None
+2026-02-15T11:17:33  INFO     Logged in to GitHub as   mc20000-01
+2026-02-15T11:17:33  INFO     Step 2 / 4 — Setting up GitHub repo
+2026-02-15T11:17:34  DEBUG    https://api.github.com:443 "GET /user HTTP/1.1" 200 None
+2026-02-15T11:17:34  DEBUG    https://api.github.com:443 "GET /repos/mc20000-01/backup-sb3-from-scratch HTTP/1.1" 404 None
+2026-02-15T11:17:34  INFO     Creating private repo 'backup-sb3-from-scratch' …
+2026-02-15T11:17:35  DEBUG    https://api.github.com:443 "POST /user/repos HTTP/1.1" 404 None
+2026-02-15T11:17:35  INFO     Repo setup failed: 404 {"message": "Not Found", "documentation_url": "https://docs.github.com/rest/repos/repos#create-a-repository-for-the-authenticated-user", "status": "404"}
+2026-02-15T11:17:50  INFO     Step 1 / 4 — Logging in
+2026-02-15T11:17:50  INFO     Scratch …
+2026-02-15T11:17:50  DEBUG    Starting new HTTPS connection (1): scratch.mit.edu:443
+2026-02-15T11:17:50  DEBUG    https://scratch.mit.edu:443 "POST /login/ HTTP/1.1" 200 171
+2026-02-15T11:17:50  DEBUG    Starting new HTTPS connection (1): scratch.mit.edu:443
+2026-02-15T11:17:50  DEBUG    https://scratch.mit.edu:443 "POST /session HTTP/1.1" 301 0
+2026-02-15T11:17:50  DEBUG    https://scratch.mit.edu:443 "GET /session/ HTTP/1.1" 200 658
+2026-02-15T11:17:50  INFO     Logged in to Scratch as  mc20000
+2026-02-15T11:17:50  INFO     GitHub …
+2026-02-15T11:17:50  DEBUG    Starting new HTTPS connection (1): api.github.com:443
+2026-02-15T11:17:51  DEBUG    https://api.github.com:443 "GET /user HTTP/1.1" 200 None
+2026-02-15T11:17:51  INFO     Logged in to GitHub as   mc20000-01
+2026-02-15T11:17:51  INFO     Step 2 / 4 — Setting up GitHub repo
+2026-02-15T11:17:51  DEBUG    https://api.github.com:443 "GET /user HTTP/1.1" 200 None
+2026-02-15T11:17:52  DEBUG    https://api.github.com:443 "GET /repos/mc20000-01/backup-sb3-from-scratch HTTP/1.1" 404 None
+2026-02-15T11:17:52  INFO     Creating private repo 'backup-sb3-from-scratch' …
+2026-02-15T11:17:52  DEBUG    https://api.github.com:443 "POST /user/repos HTTP/1.1" 404 None
+2026-02-15T11:17:52  INFO     Repo setup failed: 404 {"message": "Not Found", "documentation_url": "https://docs.github.com/rest/repos/repos#create-a-repository-for-the-authenticated-user", "status": "404"}
+2026-02-15T11:24:22  INFO     ─── session start ───
+2026-02-15T11:25:46  INFO     Step 1 / 4 — Logging in
+2026-02-15T11:25:46  INFO     Scratch …
+2026-02-15T11:25:46  DEBUG    Starting new HTTPS connection (1): scratch.mit.edu:443
+2026-02-15T11:25:46  DEBUG    https://scratch.mit.edu:443 "POST /login/ HTTP/1.1" 200 171
+2026-02-15T11:25:46  DEBUG    Starting new HTTPS connection (1): scratch.mit.edu:443
+2026-02-15T11:25:47  DEBUG    https://scratch.mit.edu:443 "POST /session HTTP/1.1" 301 0
+2026-02-15T11:25:47  DEBUG    https://scratch.mit.edu:443 "GET /session/ HTTP/1.1" 200 658
+2026-02-15T11:25:47  INFO     Logged in to Scratch as  mc20000
+2026-02-15T11:25:47  INFO     GitHub …
+2026-02-15T11:25:47  DEBUG    Starting new HTTPS connection (1): api.github.com:443
+2026-02-15T11:25:47  DEBUG    https://api.github.com:443 "GET /user HTTP/1.1" 200 None
+2026-02-15T11:25:47  INFO     Logged in to GitHub as   mc20000-01
+2026-02-15T11:25:47  INFO     Step 2 / 4 — Setting up GitHub repo
+2026-02-15T11:25:48  DEBUG    https://api.github.com:443 "GET /user HTTP/1.1" 200 None
+2026-02-15T11:25:48  DEBUG    https://api.github.com:443 "GET /repos/mc20000-01/backup-sb3-from-scratch HTTP/1.1" 200 None
+2026-02-15T11:25:48  INFO     Found existing repo: mc20000-01/backup-sb3-from-scratch
+2026-02-15T11:25:48  INFO     Step 3 / 4 — Fetching projects from Scratch
+2026-02-15T11:25:48  DEBUG    Starting new HTTPS connection (1): api.scratch.mit.edu:443
+2026-02-15T11:25:48  DEBUG    https://api.scratch.mit.edu:443 "GET /users/mc20000 HTTP/1.1" 200 350
+2026-02-15T11:25:48  INFO     Fetching your project list …
+2026-02-15T11:25:48  DEBUG    Starting new HTTPS connection (1): api.scratch.mit.edu:443
+2026-02-15T11:25:49  DEBUG    https://api.scratch.mit.edu:443 "GET /users/mc20000/projects/?limit=40&offset=0 HTTP/1.1" 200 1051
+2026-02-15T11:25:49  INFO       … 4 found so far
+2026-02-15T11:25:49  INFO     Found 4 project(s)
+2026-02-15T11:25:49  INFO     No shared projects found.
+2026-02-15T11:25:49  INFO     4 to back up now.
+2026-02-15T11:25:49  INFO     Disk space OK: 191043 MB free.
+2026-02-15T11:25:49  INFO     Step 4 / 4 — Downloading, validating, uploading
+2026-02-15T11:25:49  INFO     [1/4] quick-maths  (id: 1279700192)
+2026-02-15T11:25:49  INFO         Downloading .sb3 …
+2026-02-15T11:25:49  DEBUG    Starting new HTTPS connection (1): api.scratch.mit.edu:443
+2026-02-15T11:25:49  DEBUG    https://api.scratch.mit.edu:443 "GET /projects/1279700192 HTTP/1.1" 200 636
+2026-02-15T11:25:49  DEBUG    Starting new HTTPS connection (1): projects.scratch.mit.edu:443
+2026-02-15T11:25:49  DEBUG    https://projects.scratch.mit.edu:443 "GET /1279700192?token=1771183849_33f184a3201772a376dd820fb6b0248df597591675261707311fa46a18ae418c2de7071de42c6233451ba3751739961b946c6fb86492ac4b4e67d1fa66ab36ca HTTP/1.1" 200 3780
+2026-02-15T11:25:49  INFO         Download attempt 1/3: Bad SB3: not a valid ZIP/SB3
+2026-02-15T11:25:54  DEBUG    Starting new HTTPS connection (1): api.scratch.mit.edu:443
+2026-02-15T11:25:55  DEBUG    https://api.scratch.mit.edu:443 "GET /projects/1279700192 HTTP/1.1" 200 634
+2026-02-15T11:25:55  DEBUG    Starting new HTTPS connection (1): projects.scratch.mit.edu:443
+2026-02-15T11:25:55  DEBUG    https://projects.scratch.mit.edu:443 "GET /1279700192?token=1771183855_10924400581676fd81f6aa37bd22877e276083b4429aed19b00d0531d85083f068a385d981587a7aa7af0305d44ba1706648d86a28305a61cbde2c5420376512 HTTP/1.1" 200 3780
+2026-02-15T11:25:55  INFO         Download attempt 2/3: Bad SB3: not a valid ZIP/SB3
+2026-02-15T11:26:05  DEBUG    Starting new HTTPS connection (1): api.scratch.mit.edu:443
+2026-02-15T11:26:05  DEBUG    https://api.scratch.mit.edu:443 "GET /projects/1279700192 HTTP/1.1" 200 635
+2026-02-15T11:26:05  DEBUG    Starting new HTTPS connection (1): projects.scratch.mit.edu:443
+2026-02-15T11:26:05  DEBUG    https://projects.scratch.mit.edu:443 "GET /1279700192?token=1771183865_a257dfa099da6cbdaa1f54550b35b2438c91f9ac19ba15363074dad6456235d177e1bdcf5450cdf57a29a5f5231aedfe0eb7fd7f462e42a4e0ebe11f5e6ef162 HTTP/1.1" 200 3780
+2026-02-15T11:26:05  INFO         Download attempt 3/3: Bad SB3: not a valid ZIP/SB3
+2026-02-15T11:26:05  INFO         Direct download failed — trying share→download→unshare fallback …
+2026-02-15T11:26:05  DEBUG    Starting new HTTPS connection (1): api.scratch.mit.edu:443
+2026-02-15T11:26:06  DEBUG    https://api.scratch.mit.edu:443 "PUT /proxy/projects/1279700192/share/ HTTP/1.1" 503 455
+2026-02-15T11:26:06  INFO         Temporarily shared. Waiting 4.0s for Scratch …
+2026-02-15T11:26:10  DEBUG    Starting new HTTPS connection (1): api.scratch.mit.edu:443
+2026-02-15T11:26:10  DEBUG    https://api.scratch.mit.edu:443 "GET /projects/1279700192 HTTP/1.1" 200 633
+2026-02-15T11:26:10  DEBUG    Starting new HTTPS connection (1): projects.scratch.mit.edu:443
+2026-02-15T11:26:10  DEBUG    https://projects.scratch.mit.edu:443 "GET /1279700192?token=1771183870_5a19dbbefc029af538330159f176862a76e9a7949910f16805c4d88f619695b4c4984ab38ec3dc62f8c75775019fa7e73ffb6ce3bb8cf0ae3366106bdc4a6205 HTTP/1.1" 200 3780
+2026-02-15T11:26:10  INFO         Download attempt 1/3: Bad SB3: not a valid ZIP/SB3
+2026-02-15T11:26:15  DEBUG    Starting new HTTPS connection (1): api.scratch.mit.edu:443
+2026-02-15T11:26:15  DEBUG    https://api.scratch.mit.edu:443 "GET /projects/1279700192 HTTP/1.1" 200 633
+2026-02-15T11:26:15  DEBUG    Starting new HTTPS connection (1): projects.scratch.mit.edu:443
+2026-02-15T11:26:15  DEBUG    https://projects.scratch.mit.edu:443 "GET /1279700192?token=1771183876_7653499036756cf919fab646668b9c287dcdf81cb689f6b82dd9fe11958ce66dee6de548abe233fd144e527ba35b9e01c75ece588ffe9cb62d9d9baa4c524572 HTTP/1.1" 200 3780
+2026-02-15T11:26:15  INFO         Download attempt 2/3: Bad SB3: not a valid ZIP/SB3
+2026-02-15T11:26:25  DEBUG    Starting new HTTPS connection (1): api.scratch.mit.edu:443
+2026-02-15T11:26:26  DEBUG    https://api.scratch.mit.edu:443 "GET /projects/1279700192 HTTP/1.1" 200 634
+2026-02-15T11:26:26  DEBUG    Starting new HTTPS connection (1): projects.scratch.mit.edu:443
+2026-02-15T11:26:26  DEBUG    https://projects.scratch.mit.edu:443 "GET /1279700192?token=1771183886_6b97828f1ca14595a171c9cb06b24b067ca46955e5e6f7683cd1e27b841b99ece5083549d74f9e9ee49f0f6b2630476e8a3f3d11f93437d1d886b7b9db2d51f9 HTTP/1.1" 200 3780
+2026-02-15T11:26:26  INFO         Download attempt 3/3: Bad SB3: not a valid ZIP/SB3
+2026-02-15T11:26:26  INFO         Download still failed after sharing.
+2026-02-15T11:26:26  DEBUG    Starting new HTTPS connection (1): api.scratch.mit.edu:443
+2026-02-15T11:26:26  DEBUG    https://api.scratch.mit.edu:443 "PUT /proxy/projects/1279700192/unshare/ HTTP/1.1" 200 24
+2026-02-15T11:26:26  INFO         Re-unshared ✓ (fallback cleanup, attempt 1)
+2026-02-15T11:26:28  INFO       Share-fallback cleanup complete for id=1279700192
+2026-02-15T11:26:28  INFO         All download strategies failed — skipping.
+2026-02-15T11:26:28  INFO     [2/4] calc  (id: 1255827323)
+2026-02-15T11:26:28  INFO         Downloading .sb3 …
+2026-02-15T11:26:28  DEBUG    Starting new HTTPS connection (1): api.scratch.mit.edu:443
+2026-02-15T11:26:28  DEBUG    https://api.scratch.mit.edu:443 "GET /projects/1255827323 HTTP/1.1" 200 612
+2026-02-15T11:26:28  DEBUG    Starting new HTTPS connection (1): projects.scratch.mit.edu:443
+2026-02-15T11:26:29  DEBUG    https://projects.scratch.mit.edu:443 "GET /1255827323?token=1771183889_a6ef1da2110890529d5bcface5690dfc702083e828266e03b21ff8e3e0429d6ea0993728d6de8bcdbc90a8a708f0206b91ae709139d283e3e7defca24c6e494f HTTP/1.1" 200 9060
+2026-02-15T11:26:29  DEBUG    no probers hit minimum threshold
+2026-02-15T11:26:29  DEBUG    no probers hit minimum threshold
+2026-02-15T11:26:29  INFO         Download attempt 1/3: Bad SB3: not a valid ZIP/SB3
+2026-02-15T11:26:34  DEBUG    Starting new HTTPS connection (1): api.scratch.mit.edu:443
+2026-02-15T11:26:34  DEBUG    https://api.scratch.mit.edu:443 "GET /projects/1255827323 HTTP/1.1" 200 612
+2026-02-15T11:26:34  DEBUG    Starting new HTTPS connection (1): projects.scratch.mit.edu:443
+2026-02-15T11:26:34  DEBUG    https://projects.scratch.mit.edu:443 "GET /1255827323?token=1771183895_1f89960f5d2bfadbf0ee66f5c9140da18b07d5015f1852e5a999b0b0e50cc4bf1cf55f08ba2ba556cd3cf77004e5be0b1cecf7804590dba119ce4b47fe450bce HTTP/1.1" 200 9060
+2026-02-15T11:26:34  DEBUG    no probers hit minimum threshold
+2026-02-15T11:26:35  DEBUG    no probers hit minimum threshold
+2026-02-15T11:26:35  INFO         Download attempt 2/3: Bad SB3: not a valid ZIP/SB3
+2026-02-15T11:26:45  DEBUG    Starting new HTTPS connection (1): api.scratch.mit.edu:443
+2026-02-15T11:26:45  DEBUG    https://api.scratch.mit.edu:443 "GET /projects/1255827323 HTTP/1.1" 200 611
+2026-02-15T11:26:45  DEBUG    Starting new HTTPS connection (1): projects.scratch.mit.edu:443
+2026-02-15T11:26:45  DEBUG    https://projects.scratch.mit.edu:443 "GET /1255827323?token=1771183905_679a8a52a9aeaf98129e89576c200a220fc0810ee05cc872bd192b2d4f14854997e0bad73a7be2eb78ed1858d0a080b3f06a4c674a4b96e96c508049537eaf38 HTTP/1.1" 200 9060
+2026-02-15T11:26:45  DEBUG    no probers hit minimum threshold
+2026-02-15T11:26:45  DEBUG    no probers hit minimum threshold
+2026-02-15T11:26:45  INFO         Download attempt 3/3: Bad SB3: not a valid ZIP/SB3
+2026-02-15T11:26:45  INFO         Direct download failed — trying share→download→unshare fallback …
+2026-02-15T11:26:45  DEBUG    Starting new HTTPS connection (1): api.scratch.mit.edu:443
+2026-02-15T11:26:46  DEBUG    https://api.scratch.mit.edu:443 "PUT /proxy/projects/1255827323/share/ HTTP/1.1" 503 455
+2026-02-15T11:26:46  INFO         Temporarily shared. Waiting 4.0s for Scratch …
+2026-02-15T11:26:50  DEBUG    Starting new HTTPS connection (1): api.scratch.mit.edu:443
+2026-02-15T11:26:50  DEBUG    https://api.scratch.mit.edu:443 "GET /projects/1255827323 HTTP/1.1" 200 603
+2026-02-15T11:26:50  DEBUG    Starting new HTTPS connection (1): projects.scratch.mit.edu:443
+2026-02-15T11:26:50  DEBUG    https://projects.scratch.mit.edu:443 "GET /1255827323?token=1771183910_cb7d199cb46576decd43d2436bc68f93825d0a8c0b71740cbae233a76b6459d6f517c89455ed6d687d8050cb196594dbf43c2a7d023e489b403b9e0d6e870e82 HTTP/1.1" 200 9060
+2026-02-15T11:26:50  DEBUG    no probers hit minimum threshold
+2026-02-15T11:26:50  DEBUG    no probers hit minimum threshold
+2026-02-15T11:26:50  INFO         Download attempt 1/3: Bad SB3: not a valid ZIP/SB3
+2026-02-15T11:26:55  DEBUG    Starting new HTTPS connection (1): api.scratch.mit.edu:443
+2026-02-15T11:26:55  DEBUG    https://api.scratch.mit.edu:443 "GET /projects/1255827323 HTTP/1.1" 200 603
+2026-02-15T11:26:55  DEBUG    Starting new HTTPS connection (1): projects.scratch.mit.edu:443
+2026-02-15T11:26:56  DEBUG    https://projects.scratch.mit.edu:443 "GET /1255827323?token=1771183916_ff9b2f046804b5b1239eb33d565790bf91989ac29646f1e3bbc423138cbd80c9a3f299fff20d2869a463e139df7b5b48b5fdd6dd1ba14b5b2bee9cf7507dcd59 HTTP/1.1" 200 9060
+2026-02-15T11:26:56  DEBUG    no probers hit minimum threshold
+2026-02-15T11:26:56  DEBUG    no probers hit minimum threshold
+2026-02-15T11:26:56  INFO         Download attempt 2/3: Bad SB3: not a valid ZIP/SB3
+2026-02-15T11:27:06  DEBUG    Starting new HTTPS connection (1): api.scratch.mit.edu:443
+2026-02-15T11:27:06  DEBUG    https://api.scratch.mit.edu:443 "GET /projects/1255827323 HTTP/1.1" 200 599
+2026-02-15T11:27:06  DEBUG    Starting new HTTPS connection (1): projects.scratch.mit.edu:443
+2026-02-15T11:27:06  DEBUG    https://projects.scratch.mit.edu:443 "GET /1255827323?token=1771183927_8506fced552269eaec061792399e6305c4834944429394166701ac19e5488cdde3b9bef1f044db3fa4ae4fca89b3fa0225792efa57934cec76718502c04c98ea HTTP/1.1" 200 9060
+2026-02-15T11:27:06  DEBUG    no probers hit minimum threshold
+2026-02-15T11:27:07  DEBUG    no probers hit minimum threshold
+2026-02-15T11:27:07  INFO         Download attempt 3/3: Bad SB3: not a valid ZIP/SB3
+2026-02-15T11:27:07  INFO         Download still failed after sharing.
+2026-02-15T11:27:07  DEBUG    Starting new HTTPS connection (1): api.scratch.mit.edu:443
+2026-02-15T11:27:07  DEBUG    https://api.scratch.mit.edu:443 "PUT /proxy/projects/1255827323/unshare/ HTTP/1.1" 200 24
+2026-02-15T11:27:07  INFO         Re-unshared ✓ (fallback cleanup, attempt 1)
+2026-02-15T11:27:09  INFO       Share-fallback cleanup complete for id=1255827323
+2026-02-15T11:27:09  INFO         All download strategies failed — skipping.
+2026-02-15T11:27:09  INFO     [3/4] SHA-256 with hps detector  (id: 1264420376)
+2026-02-15T11:27:09  INFO         Downloading .sb3 …
+2026-02-15T11:27:09  DEBUG    Starting new HTTPS connection (1): api.scratch.mit.edu:443
+2026-02-15T11:27:09  DEBUG    https://api.scratch.mit.edu:443 "GET /projects/1264420376 HTTP/1.1" 200 623
+2026-02-15T11:27:09  DEBUG    Starting new HTTPS connection (1): projects.scratch.mit.edu:443
+2026-02-15T11:27:09  DEBUG    https://projects.scratch.mit.edu:443 "GET /1264420376?token=1771183930_4e904fd97003bf12503eae13f13275d849072cea2a2087960bda1c84896a08b03dd5e95abcd6b4d7e9f0891f3f871d2eb357f312540654ae4033a82b17a1f065 HTTP/1.1" 200 31770
+2026-02-15T11:27:10  INFO         Download attempt 1/3: Bad SB3: not a valid ZIP/SB3
+2026-02-15T11:27:15  DEBUG    Starting new HTTPS connection (1): api.scratch.mit.edu:443
+2026-02-15T11:27:15  DEBUG    https://api.scratch.mit.edu:443 "GET /projects/1264420376 HTTP/1.1" 200 624
+2026-02-15T11:27:15  DEBUG    Starting new HTTPS connection (1): projects.scratch.mit.edu:443
+2026-02-15T11:27:15  DEBUG    https://projects.scratch.mit.edu:443 "GET /1264420376?token=1771183935_d70bb58b904ee6ec4a42688f14696f7dfbfa823254edcc15631f4e7e279418d7e933c09d39ec900d19715702132a68cef3bc3fc96887343429884fd32a6c7138 HTTP/1.1" 200 31770
+2026-02-15T11:27:15  INFO         Download attempt 2/3: Bad SB3: not a valid ZIP/SB3
+2026-02-15T11:27:25  DEBUG    Starting new HTTPS connection (1): api.scratch.mit.edu:443
+2026-02-15T11:27:26  DEBUG    https://api.scratch.mit.edu:443 "GET /projects/1264420376 HTTP/1.1" 200 623
+2026-02-15T11:27:26  DEBUG    Starting new HTTPS connection (1): projects.scratch.mit.edu:443
+2026-02-15T11:27:26  DEBUG    https://projects.scratch.mit.edu:443 "GET /1264420376?token=1771183946_f4b770014f44656cd76397eeab8e0ada1e6b15e0d7fa5667832dd6575d569ec5efae517c7113b342d5439c867f82d06c56902fa3e60d5937516c0fa6bce49cb4 HTTP/1.1" 200 31770
+2026-02-15T11:27:26  INFO         Download attempt 3/3: Bad SB3: not a valid ZIP/SB3
+2026-02-15T11:27:26  INFO         Direct download failed — trying share→download→unshare fallback …
+2026-02-15T11:27:26  DEBUG    Starting new HTTPS connection (1): api.scratch.mit.edu:443
+2026-02-15T11:27:27  DEBUG    https://api.scratch.mit.edu:443 "PUT /proxy/projects/1264420376/share/ HTTP/1.1" 503 455
+2026-02-15T11:27:27  INFO         Temporarily shared. Waiting 4.0s for Scratch …
+2026-02-15T11:27:31  DEBUG    Starting new HTTPS connection (1): api.scratch.mit.edu:443
+2026-02-15T11:27:31  DEBUG    https://api.scratch.mit.edu:443 "GET /projects/1264420376 HTTP/1.1" 200 627
+2026-02-15T11:27:31  DEBUG    Starting new HTTPS connection (1): projects.scratch.mit.edu:443
+2026-02-15T11:27:31  DEBUG    https://projects.scratch.mit.edu:443 "GET /1264420376?token=1771183952_654618b09ff5d772511a6bfb8b6e145c2a0bb89a3ee8453f8193dd62de59eb408288a40af2fbb80365ba0aa58aa47d7af2e4fbc6f71dbba184358e8c46a995af HTTP/1.1" 200 31770
+2026-02-15T11:27:31  INFO         Download attempt 1/3: Bad SB3: not a valid ZIP/SB3
+2026-02-15T11:27:36  DEBUG    Starting new HTTPS connection (1): api.scratch.mit.edu:443
+2026-02-15T11:27:37  DEBUG    https://api.scratch.mit.edu:443 "GET /projects/1264420376 HTTP/1.1" 200 625
+2026-02-15T11:27:37  DEBUG    Starting new HTTPS connection (1): projects.scratch.mit.edu:443
+2026-02-15T11:27:37  DEBUG    https://projects.scratch.mit.edu:443 "GET /1264420376?token=1771183957_3ff52570467224cacf0d87620dc401c823cc15f255a530e02b0bbfa166bc6e43cb5bcb81f85b69b8dd5842ac3e4f6c5e068161a1b4eae5112f527224da55bfa5 HTTP/1.1" 200 31770
+2026-02-15T11:27:37  INFO         Download attempt 2/3: Bad SB3: not a valid ZIP/SB3
+2026-02-15T11:27:47  DEBUG    Starting new HTTPS connection (1): api.scratch.mit.edu:443
+2026-02-15T11:27:47  DEBUG    https://api.scratch.mit.edu:443 "GET /projects/1264420376 HTTP/1.1" 200 628
+2026-02-15T11:27:47  DEBUG    Starting new HTTPS connection (1): projects.scratch.mit.edu:443
+2026-02-15T11:27:47  DEBUG    https://projects.scratch.mit.edu:443 "GET /1264420376?token=1771183968_4159a3035ef273f9293adfab393d8783ebe2fb7e846753152a1cad8716f70ec9f55e91abe8d1458830241bffa2e9c0d43f3be63ad98fb9c88cfb2251eaf1a368 HTTP/1.1" 200 31770
+2026-02-15T11:27:48  INFO         Download attempt 3/3: Bad SB3: not a valid ZIP/SB3
+2026-02-15T11:27:48  INFO         Download still failed after sharing.
+2026-02-15T11:27:48  DEBUG    Starting new HTTPS connection (1): api.scratch.mit.edu:443
+2026-02-15T11:27:48  DEBUG    https://api.scratch.mit.edu:443 "PUT /proxy/projects/1264420376/unshare/ HTTP/1.1" 503 454
+2026-02-15T11:27:48  INFO         Re-unshared ✓ (fallback cleanup, attempt 1)
+2026-02-15T11:27:50  INFO       Share-fallback cleanup complete for id=1264420376
+2026-02-15T11:27:50  INFO         All download strategies failed — skipping.
+2026-02-15T11:27:50  INFO     [4/4] wit :sob: looking for @xDcorruptZ  (id: 1264360476)
+2026-02-15T11:27:50  INFO         Downloading .sb3 …
+2026-02-15T11:27:50  DEBUG    Starting new HTTPS connection (1): api.scratch.mit.edu:443
+2026-02-15T11:27:50  DEBUG    https://api.scratch.mit.edu:443 "GET /projects/1264360476 HTTP/1.1" 200 759
+2026-02-15T11:27:50  DEBUG    Starting new HTTPS connection (1): projects.scratch.mit.edu:443
+2026-02-15T11:27:50  DEBUG    https://projects.scratch.mit.edu:443 "GET /1264360476?token=1771183971_0c18b464dac159709c784e2a8d7e0ccb36e87047c58be97cbc66ba0cacb89791aac445f7be1a025c5869835f06d8abe852e8e9937519dc6aa812bd6f9c59567b HTTP/1.1" 200 516
+2026-02-15T11:27:50  INFO         Download attempt 1/3: Bad SB3: not a valid ZIP/SB3
+2026-02-15T11:27:55  DEBUG    Starting new HTTPS connection (1): api.scratch.mit.edu:443
+2026-02-15T11:27:56  DEBUG    https://api.scratch.mit.edu:443 "GET /projects/1264360476 HTTP/1.1" 200 756
+2026-02-15T11:27:56  DEBUG    Starting new HTTPS connection (1): projects.scratch.mit.edu:443
+2026-02-15T11:27:56  DEBUG    https://projects.scratch.mit.edu:443 "GET /1264360476?token=1771183976_f768fc0745b2812537c20e48cc4f238076def0e9f3d36765f81de1c9ace41d1ae1422dec4f4560e90d7e092dcf75bb9418eab366dfc2a84c0e8d5fad6dfde940 HTTP/1.1" 200 516
+2026-02-15T11:27:56  INFO         Download attempt 2/3: Bad SB3: not a valid ZIP/SB3
+2026-02-15T11:28:06  DEBUG    Starting new HTTPS connection (1): api.scratch.mit.edu:443
+2026-02-15T11:28:06  DEBUG    https://api.scratch.mit.edu:443 "GET /projects/1264360476 HTTP/1.1" 200 760
+2026-02-15T11:28:06  DEBUG    Starting new HTTPS connection (1): projects.scratch.mit.edu:443
+2026-02-15T11:28:06  DEBUG    https://projects.scratch.mit.edu:443 "GET /1264360476?token=1771183987_392a5fb313cdf31f88a1e49c68016a731a5408ff2da309489068388b76e8fc01cd2c52401f834ac50a3d2dcb14a6dbad6de96aa43c918685e516c945ded57c25 HTTP/1.1" 200 516
+2026-02-15T11:28:06  INFO         Download attempt 3/3: Bad SB3: not a valid ZIP/SB3
+2026-02-15T11:28:06  INFO         Direct download failed — trying share→download→unshare fallback …
+2026-02-15T11:28:06  DEBUG    Starting new HTTPS connection (1): api.scratch.mit.edu:443
+2026-02-15T11:28:22  DEBUG    https://api.scratch.mit.edu:443 "PUT /proxy/projects/1264360476/share/ HTTP/1.1" 503 455
+2026-02-15T11:28:22  INFO         Temporarily shared. Waiting 4.0s for Scratch …
+2026-02-15T11:28:26  DEBUG    Starting new HTTPS connection (1): api.scratch.mit.edu:443
+2026-02-15T11:28:26  DEBUG    https://api.scratch.mit.edu:443 "GET /projects/1264360476 HTTP/1.1" 200 764
+2026-02-15T11:28:26  DEBUG    Starting new HTTPS connection (1): projects.scratch.mit.edu:443
+2026-02-15T11:28:26  DEBUG    https://projects.scratch.mit.edu:443 "GET /1264360476?token=1771184006_7758ddc22ee00ec4ef87047a6b947bed8dbc7ec6c525bf629ee820e1a1146ffaa0973fe964e0df69813727829eb34544e350af806bae6975dc4a60057da3c0ce HTTP/1.1" 200 516
+2026-02-15T11:28:26  INFO         Download attempt 1/3: Bad SB3: not a valid ZIP/SB3
+2026-02-15T11:28:31  DEBUG    Starting new HTTPS connection (1): api.scratch.mit.edu:443
+2026-02-15T11:28:31  DEBUG    https://api.scratch.mit.edu:443 "GET /projects/1264360476 HTTP/1.1" 200 760
+2026-02-15T11:28:31  DEBUG    Starting new HTTPS connection (1): projects.scratch.mit.edu:443
+2026-02-15T11:28:31  DEBUG    https://projects.scratch.mit.edu:443 "GET /1264360476?token=1771184012_bae68de604e40268ed7aa655e86ca564a169bb542163e6b09471fa70c79968e4771f665950a1b0ae431c62e1620da5de8491dcd7f1a8be891107541f79cfe2ca HTTP/1.1" 200 516
+2026-02-15T11:28:31  INFO         Download attempt 2/3: Bad SB3: not a valid ZIP/SB3
+2026-02-15T11:28:41  DEBUG    Starting new HTTPS connection (1): api.scratch.mit.edu:443
+2026-02-15T11:28:42  DEBUG    https://api.scratch.mit.edu:443 "GET /projects/1264360476 HTTP/1.1" 200 760
+2026-02-15T11:28:42  DEBUG    Starting new HTTPS connection (1): projects.scratch.mit.edu:443
+2026-02-15T11:28:42  DEBUG    https://projects.scratch.mit.edu:443 "GET /1264360476?token=1771184022_37fb3b62b2940044b15efef9745fd60ec2d700ca61f954fca4a7ac04c7c513f317d975c5d057adf987e04c0a708b2c44c2277ab97966ca2e1ca0dc79e0b207cc HTTP/1.1" 200 516
+2026-02-15T11:28:42  INFO         Download attempt 3/3: Bad SB3: not a valid ZIP/SB3
+2026-02-15T11:28:42  INFO         Download still failed after sharing.
+2026-02-15T11:28:42  DEBUG    Starting new HTTPS connection (1): api.scratch.mit.edu:443
+2026-02-15T11:28:42  DEBUG    https://api.scratch.mit.edu:443 "PUT /proxy/projects/1264360476/unshare/ HTTP/1.1" 200 24
+2026-02-15T11:28:42  INFO         Re-unshared ✓ (fallback cleanup, attempt 1)
+2026-02-15T11:28:44  INFO       Share-fallback cleanup complete for id=1264360476
+2026-02-15T11:28:44  INFO         All download strategies failed — skipping.
+2026-02-15T11:28:44  INFO     Cleaning up …
+2026-02-15T11:28:44  INFO     ━━ Done!
+2026-02-15T11:28:44  INFO     Total:      4
+2026-02-15T11:28:44  INFO     This run:   0 backed up
+2026-02-15T11:28:44  WARNING  Failed:     4
+2026-02-15T11:28:44  WARNING    • quick-maths (id 1279700192) — download failed
+2026-02-15T11:28:44  WARNING    • calc (id 1255827323) — download failed
+2026-02-15T11:28:44  WARNING    • SHA-256 with hps detector (id 1264420376) — download failed
+2026-02-15T11:28:44  WARNING    • wit :sob: looking for @xDcorruptZ (id 1264360476) — download failed
+2026-02-15T11:28:44  INFO     Workspace:  /home/mc20000/sb3bck/1/scratch_backup_workspace
+2026-02-15T11:28:44  INFO     Log:        /home/mc20000/sb3bck/1/scratch_backup_workspace/backup.log
+2026-02-15T11:29:00  DEBUG    Starting new HTTPS connection (1): scratch.mit.edu:443
+2026-02-15T11:29:09  DEBUG    https://scratch.mit.edu:443 "POST /login/ HTTP/1.1" 200 171
+2026-02-15T11:29:09  DEBUG    Starting new HTTPS connection (1): scratch.mit.edu:443
+2026-02-15T11:29:16  DEBUG    https://scratch.mit.edu:443 "POST /session HTTP/1.1" 301 0
+2026-02-15T11:29:16  DEBUG    https://scratch.mit.edu:443 "GET /session/ HTTP/1.1" 200 658
+2026-02-15T11:29:16  DEBUG    Starting new HTTPS connection (1): api.github.com:443
+2026-02-15T11:29:16  DEBUG    https://api.github.com:443 "GET /user HTTP/1.1" 200 None
+2026-02-15T11:33:04  INFO     ─── session start ───
+2026-02-15T11:33:43  INFO     Step 1 / 4 — Logging in
+2026-02-15T11:33:43  INFO     Scratch …
+2026-02-15T11:33:43  DEBUG    Starting new HTTPS connection (1): scratch.mit.edu:443
+2026-02-15T11:33:44  DEBUG    https://scratch.mit.edu:443 "POST /login/ HTTP/1.1" 200 171
+2026-02-15T11:33:44  DEBUG    Starting new HTTPS connection (1): scratch.mit.edu:443
+2026-02-15T11:33:47  DEBUG    https://scratch.mit.edu:443 "POST /session HTTP/1.1" 301 0
+2026-02-15T11:33:47  DEBUG    https://scratch.mit.edu:443 "GET /session/ HTTP/1.1" 200 658
+2026-02-15T11:33:47  INFO     Logged in to Scratch as  mc20000
+2026-02-15T11:33:47  INFO     GitHub …
+2026-02-15T11:33:47  DEBUG    Starting new HTTPS connection (1): api.github.com:443
+2026-02-15T11:33:48  DEBUG    https://api.github.com:443 "GET /user HTTP/1.1" 200 None
+2026-02-15T11:33:48  INFO     Logged in to GitHub as   mc20000-01
+2026-02-15T11:33:48  INFO     Step 2 / 4 — Setting up GitHub repo
+2026-02-15T11:33:48  DEBUG    https://api.github.com:443 "GET /user HTTP/1.1" 200 None
+2026-02-15T11:33:48  DEBUG    https://api.github.com:443 "GET /repos/mc20000-01/backup-sb3-from-scratch HTTP/1.1" 200 None
+2026-02-15T11:33:48  INFO     Found existing repo: mc20000-01/backup-sb3-from-scratch
+2026-02-15T11:33:48  INFO     Step 3 / 4 — Fetching projects from Scratch
+2026-02-15T11:33:48  DEBUG    Starting new HTTPS connection (1): api.scratch.mit.edu:443
+2026-02-15T11:33:49  DEBUG    https://api.scratch.mit.edu:443 "GET /users/mc20000 HTTP/1.1" 200 350
+2026-02-15T11:33:49  INFO     Fetching your project list …
+2026-02-15T11:33:49  DEBUG    Starting new HTTPS connection (1): api.scratch.mit.edu:443
+2026-02-15T11:33:49  DEBUG    https://api.scratch.mit.edu:443 "GET /users/mc20000/projects/?limit=40&offset=0 HTTP/1.1" 200 517
+2026-02-15T11:33:49  INFO       … 1 found so far
+2026-02-15T11:33:49  INFO     Found 1 project(s)
+2026-02-15T11:33:49  INFO     No shared projects found.
+2026-02-15T11:33:49  INFO     1 to back up now.
+2026-02-15T11:33:49  INFO     Disk space OK: 191032 MB free.
+2026-02-15T11:33:49  INFO     Step 4 / 4 — Downloading, validating, uploading
+2026-02-15T11:33:49  INFO     [1/1] SHA-256 with hps detector  (id: 1264420376)
+2026-02-15T11:33:49  INFO         Downloading .sb3 …
+2026-02-15T11:33:49  INFO         Could not access scratchattach session.
+2026-02-15T11:33:49  INFO         Direct download failed — trying share→download→unshare fallback …
+2026-02-15T11:33:49  DEBUG    Starting new HTTPS connection (1): api.scratch.mit.edu:443
+2026-02-15T11:33:49  DEBUG    https://api.scratch.mit.edu:443 "PUT /proxy/projects/1264420376/share/ HTTP/1.1" 503 455
+2026-02-15T11:33:49  INFO         Temporarily shared. Waiting 4.0s for Scratch …
+2026-02-15T11:33:53  INFO         Could not access scratchattach session.
+2026-02-15T11:33:53  INFO         Download still failed after sharing.
+2026-02-15T11:33:53  DEBUG    Starting new HTTPS connection (1): api.scratch.mit.edu:443
+2026-02-15T11:33:54  DEBUG    https://api.scratch.mit.edu:443 "PUT /proxy/projects/1264420376/unshare/ HTTP/1.1" 200 24
+2026-02-15T11:33:54  INFO         Re-unshared ✓ (fallback cleanup, attempt 1)
+2026-02-15T11:33:56  INFO       Share-fallback cleanup complete for id=1264420376
+2026-02-15T11:33:56  INFO         All download strategies failed — skipping.
+2026-02-15T11:33:56  INFO     Cleaning up …
+2026-02-15T11:33:56  INFO     ━━ Done!
+2026-02-15T11:33:56  INFO     Total:      1
+2026-02-15T11:33:56  INFO     This run:   0 backed up
+2026-02-15T11:33:56  WARNING  Failed:     1
+2026-02-15T11:33:56  WARNING    • quick-maths (id 1279700192) — download failed
+2026-02-15T11:33:56  WARNING    • calc (id 1255827323) — download failed
+2026-02-15T11:33:56  WARNING    • SHA-256 with hps detector (id 1264420376) — download failed
+2026-02-15T11:33:56  WARNING    • wit :sob: looking for @xDcorruptZ (id 1264360476) — download failed
+2026-02-15T11:33:56  WARNING    • SHA-256 with hps detector (id 1264420376) — download failed
+2026-02-15T11:33:56  INFO     Workspace:  /home/mc20000/sb3bck/1/scratch_backup_workspace
+2026-02-15T11:33:56  INFO     Log:        /home/mc20000/sb3bck/1/scratch_backup_workspace/backup.log
+2026-02-15T11:36:49  INFO     ─── session start ───
+2026-02-15T11:37:02  INFO     Step 1 / 4 — Logging in
+2026-02-15T11:37:02  INFO     Scratch …
+2026-02-15T11:37:02  DEBUG    Starting new HTTPS connection (1): scratch.mit.edu:443
+2026-02-15T11:37:04  DEBUG    https://scratch.mit.edu:443 "POST /login/ HTTP/1.1" 200 171
+2026-02-15T11:37:04  DEBUG    Starting new HTTPS connection (1): scratch.mit.edu:443
+2026-02-15T11:37:04  DEBUG    https://scratch.mit.edu:443 "POST /session HTTP/1.1" 301 0
+2026-02-15T11:37:04  DEBUG    https://scratch.mit.edu:443 "GET /session/ HTTP/1.1" 200 658
+2026-02-15T11:37:04  INFO     Logged in to Scratch as  mc20000
+2026-02-15T11:37:04  INFO     GitHub …
+2026-02-15T11:37:04  DEBUG    Starting new HTTPS connection (1): api.github.com:443
+2026-02-15T11:37:05  DEBUG    https://api.github.com:443 "GET /user HTTP/1.1" 200 None
+2026-02-15T11:37:05  INFO     Logged in to GitHub as   mc20000-01
+2026-02-15T11:37:05  INFO     Step 2 / 4 — Setting up GitHub repo
+2026-02-15T11:37:05  DEBUG    https://api.github.com:443 "GET /user HTTP/1.1" 200 None
+2026-02-15T11:37:06  DEBUG    https://api.github.com:443 "GET /repos/mc20000-01/backup-sb3-from-scratch HTTP/1.1" 200 None
+2026-02-15T11:37:06  INFO     Found existing repo: mc20000-01/backup-sb3-from-scratch
+2026-02-15T11:37:06  INFO     Step 3 / 4 — Fetching projects from Scratch
+2026-02-15T11:37:06  DEBUG    Starting new HTTPS connection (1): api.scratch.mit.edu:443
+2026-02-15T11:37:06  DEBUG    https://api.scratch.mit.edu:443 "GET /users/mc20000 HTTP/1.1" 200 350
+2026-02-15T11:37:06  INFO     Fetching your project list …
+2026-02-15T11:37:06  DEBUG    Starting new HTTPS connection (1): api.scratch.mit.edu:443
+2026-02-15T11:37:06  DEBUG    https://api.scratch.mit.edu:443 "GET /users/mc20000/projects/?limit=40&offset=0 HTTP/1.1" 200 22
+2026-02-15T11:37:06  WARNING  No projects found — nothing to back up.
+2026-02-15T11:37:24  INFO     ─── session start ───

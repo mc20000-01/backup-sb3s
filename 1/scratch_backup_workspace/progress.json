@@ -1,0 +1,30 @@
+{
+  "uploaded": [],
+  "failed": [
+    {
+      "id": "1279700192",
+      "title": "quick-maths",
+      "error": "download failed"
+    },
+    {
+      "id": "1255827323",
+      "title": "calc",
+      "error": "download failed"
+    },
+    {
+      "id": "1264420376",
+      "title": "SHA-256 with hps detector",
+      "error": "download failed"
+    },
+    {
+      "id": "1264360476",
+      "title": "wit :sob: looking for @xDcorruptZ",
+      "error": "download failed"
+    },
+    {
+      "id": "1264420376",
+      "title": "SHA-256 with hps detector",
+      "error": "download failed"
+    }
+  ]
+}
